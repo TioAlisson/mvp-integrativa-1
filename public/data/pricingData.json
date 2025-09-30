@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Startup",
+    "subtitle": "Perfeito para equipes pequenas que estão em crescimento",
+    "price": 49.99,
+    "features": [
+      "Rastreamento de custo de contratação",
+      "Análises básicas de retenção",
+      "Painel da equipe",
+      "Relatórios por e-mail",
+      "Até 3 equipes",
+      "3 usuários administradores"
+    ],
+    "buttonText": "Iniciar Teste Gratuito",
+    "href": "/"
+  },
+  {
+    "titleHeader": "Mais Popular",
+    "title": "Crescimento",
+    "subtitle": "Para equipes em rápido crescimento e organizações médias",
+    "price": 99.99,
+    "features": [
+      "Tudo do Startup",
+      "Análises avançadas de retenção",
+      "Painéis personalizados",
+      "Comparações entre departamentos",
+      "Previsão de retenção",
+      "Até 10 equipes",
+      "10 usuários administradores",
+      "Exportação de dados"
+    ],
+    "buttonText": "Iniciar Teste Gratuito",
+    "href": "/"
+  }
+]

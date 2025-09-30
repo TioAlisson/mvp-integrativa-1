@@ -1,0 +1,6 @@
+[
+    { "href": "#home", "name": "Início" },
+    { "href": "#features", "name": "Recursos" },
+    { "href": "#benefits", "name": "Benefícios" },
+    { "href": "#pricing", "name": "Preços" }
+]
